@@ -17,7 +17,7 @@ Cave Duck · Teapot · Unichat
 <br>
 
 <div align="center">
-  <img src="img/workspace.png" width="850"/>
+ <img src="https://raw.githubusercontent.com/uuyeonn/uyeon-grok-builders/main/img/workspace.png" width="850"/>
 </div>
 
 <br>
