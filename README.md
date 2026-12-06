@@ -1,107 +1,67 @@
-<div align="center">
+# UYEON
 
-<img src="img/uyeon_avatar.png" width="230"/>
+![UYEON · Original AI Character IP Creator](img/creator.svg)
 
-### UYEON
-**Original AI Character IP Creator**
+[X · @uuuyeonn](https://x.com/uuuyeonn)
 
-Cave Duck · Teapot · Unichat
+![How I build a character](img/practice.svg)
 
-<br>
+![Inside the studio](img/system.svg)
 
-[![X](https://img.shields.io/badge/X-@uuuyeonn-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/uuuyeonn)
-[![Cave Duck](https://img.shields.io/badge/Cave%20Duck-Seon%20Iyu-7c3aed?style=for-the-badge)](https://caveduck.io/ko/share/characters/bcea8609-afdd-427e-92b7-afb463646497?rc=S62rAkErzs&_share_hash=)
+![What I want to build](img/build.svg)
 
-</div>
+[![Seon Iyu](img/work.svg)](https://caveduck.io/ko/share/characters/bcea8609-afdd-427e-92b7-afb463646497?rc=S62rAkErzs&_share_hash=)
 
-<br>
+![Beyond chat](img/direction.svg)
 
-<div align="center">
- <img src="https://raw.githubusercontent.com/uuyeonn/uyeon-grok-builders/main/img/workspace.png" width="850"/>
-</div>
+<details>
 
-<br>
+<summary>Read the text version</summary>
 
----
+## UYEON
 
-### Profile
+Original AI Character IP Creator · Cave Duck · Teapot · Unichat
 
-I design and develop high-quality AI characters from the ground up, treating them as long-term original IPs rather than disposable chatbots.
+### How I build a character
 
-- Deep world-building
-- Detailed lorebooks
-- Highly consistent system prompts
-- Multi-platform optimization
-- Long-term IP development
+**World and voice** — I build original characters from the ground up, starting with their worlds, their voices, and the choices they would make.
 
-My focus is on creating characters whose settings and personalities remain stable across long conversations and multiple platforms.
+**Across conversations** — I use lorebooks, system prompts, and platform-specific tests to keep a character recognizable over long conversations.
 
----
+### Inside the studio
 
-### Current System
+**Claude** — Storytelling, character voice, and lore consistency.
 
-I already run a working multi-LLM production workflow:
+**ChatGPT** — Independent review, technical verification, and business judgment.
 
-| Role | Model | Function |
-|------|-------|----------|
-| Narrative & Production | Claude | Main storytelling, character voice, lore consistency |
-| Verification & Decision | ChatGPT | Independent review and business judgment |
-| Visual / Trend / Source | Gemini | Visual direction, trend analysis, source checking |
+**Gemini** — Visual analysis, trend research, and source checking.
 
-I want to add **Grok Build** and **Grok Bot** as the execution layer on top of this existing system.
+### What I want to build
 
----
+I want to add Grok Build and Grok Bot as the execution layer for my existing production workflow.
 
-### What I want to build with Grok
+**Character Consistency Agent** — Trace a break in character to the turn where it happened, check it against the lore, and propose a correction.
 
-1. **Character Consistency Agent**  
-   A long-running agent that monitors multi-turn chats and multi-platform outputs, then detects and corrects lore breaks.
+**Prompt & Lorebook A/B Testing** — Run the same scene with two revisions and compare consistency, immersion, and character fidelity.
 
-2. **Prompt & Lorebook A/B Testing**  
-   Automatic testing and scoring of different versions based on consistency, immersion, and character fidelity.
+**IP Asset Version Control** — Connect each test log to the character bible, prompt, and lorebook used for that run.
 
-3. **IP Asset Version Control**  
-   Centralized management of character bibles, lorebooks, prompts, and test logs.
+**Cross-Model Orchestrator** — Compare outputs from Claude, ChatGPT, and Gemini. Flag contradictions for my review.
 
-4. **Cross-Model Orchestrator**  
-   Takes outputs from Claude, ChatGPT, and Gemini, checks for contradictions, and returns a cleaned result.
+**Reaction & Trend Monitor** — Summarize real player feedback and use recurring reactions to suggest updates.
 
-5. **Reaction & Trend Monitor**  
-   Summarizes real user reactions and suggests character updates.
+### Seon Iyu
 
----
+**LN-07  ·  Companion android** — A prototype undergoing evaluation. Emotional expression is a product feature. Genuine emotion is considered a defect.
 
-### Featured Character — Seon Iyu
+**Available on Cave Duck** — Open the character page ↗
 
-<div align="center">
-  <img src="img/seoniyu.png" width="320"/>
-</div>
+### Beyond chat
 
-<br>
+**Long-term direction** — I want to bring these characters into short narrative videos, visual stories, voice-based promotions, and eventually their own sites or apps.
 
-An android prototype currently undergoing evaluation.  
-Emotional expression is treated as a product feature, while genuine emotion is considered a defect.
+**For other builders** — I’m open to sharing selected methods, prompt structures, and testing approaches.
 
-Now publicly available on Cave Duck.
+[Meet Seon Iyu on Cave Duck](https://caveduck.io/ko/share/characters/bcea8609-afdd-427e-92b7-afb463646497?rc=S62rAkErzs&_share_hash=)
 
----
-
-### Longer-term Direction
-
-I want these characters to exist beyond chat:
-
-- Short narrative videos
-- Visual stories
-- Voice-based promotional content
-- Eventually simple IP sites or applications
-
-As someone who already treats AI characters as long-term original IPs, I believe practical feedback from this perspective can be useful as Grok’s agent tools continue to evolve.
-
----
-
-<div align="center">
-  <br>
-  <sub>I’m open to sharing selected methods, prompt structures, or testing approaches with other builders.</sub>
-  <br><br>
-  <a href="https://x.com/uuuyeonn">@uuuyeonn</a>
-</div>
+</details>
