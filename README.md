@@ -1,67 +1,49 @@
-# UYEON
-
 ![UYEON · Original AI Character IP Creator](img/creator.svg)
 
-[X · @uuuyeonn](https://x.com/uuuyeonn)
+[![X · @uuuyeonn](img/x-profile.svg)][x] [![Cave Duck · Meet Seon Iyu](img/caveduck.svg)][caveduck]
 
 ![How I build a character](img/practice.svg)
 
-![Inside the studio](img/system.svg)
+![Inside the studio · Claude, ChatGPT, and Gemini](img/system.svg)
 
-![What I want to build](img/build.svg)
+![What I want to build with Grok](img/build.svg)
 
-[![Seon Iyu](img/work.svg)](https://caveduck.io/ko/share/characters/bcea8609-afdd-427e-92b7-afb463646497?rc=S62rAkErzs&_share_hash=)
+[![Seon Iyu · LN-07 · Companion android under evaluation](img/work.svg)][caveduck]
 
-![Beyond chat](img/direction.svg)
+[**Meet Seon Iyu on Cave Duck ↗**][caveduck]
+
+![Beyond chat · UYEON’s long-term direction](img/direction.svg)
 
 <details>
+<summary>Read the creator profile as text</summary>
 
-<summary>Read the text version</summary>
+### UYEON · Original AI Character IP Creator
 
-## UYEON
-
-Original AI Character IP Creator · Cave Duck · Teapot · Unichat
-
-### How I build a character
-
-**World and voice** — I build original characters from the ground up, starting with their worlds, their voices, and the choices they would make.
-
-**Across conversations** — I use lorebooks, system prompts, and platform-specific tests to keep a character recognizable over long conversations.
+I develop original characters for long conversations across platforms. My work spans worldbuilding, lorebooks, system prompts, and visual assets.
 
 ### Inside the studio
 
-**Claude** — Storytelling, character voice, and lore consistency.
+Claude develops the story and character voice. ChatGPT independently reviews the work and supports business decisions. Gemini analyzes visuals, researches trends, and checks sources.
 
-**ChatGPT** — Independent review, technical verification, and business judgment.
+### What I want to build with Grok
 
-**Gemini** — Visual analysis, trend research, and source checking.
+I want to add Grok Build and Grok Bot to my existing workflow.
 
-### What I want to build
+1. **Character Consistency Agent** — Trace breaks in character to specific turns and propose corrections grounded in the lore.
+2. **Prompt & Lorebook A/B Testing** — Compare two revisions of the same scene for consistency, immersion, and character fidelity.
+3. **IP Asset Version Control** — Link each test log to its character bible, prompt, and lorebook revision.
+4. **Cross-Model Orchestrator** — Compare model outputs and flag contradictions for review.
+5. **Reaction & Trend Monitor** — Summarize real player feedback and suggest updates.
 
-I want to add Grok Build and Grok Bot as the execution layer for my existing production workflow.
+### Featured character · Seon Iyu
 
-**Character Consistency Agent** — Trace a break in character to the turn where it happened, check it against the lore, and propose a correction.
-
-**Prompt & Lorebook A/B Testing** — Run the same scene with two revisions and compare consistency, immersion, and character fidelity.
-
-**IP Asset Version Control** — Connect each test log to the character bible, prompt, and lorebook used for that run.
-
-**Cross-Model Orchestrator** — Compare outputs from Claude, ChatGPT, and Gemini. Flag contradictions for my review.
-
-**Reaction & Trend Monitor** — Summarize real player feedback and use recurring reactions to suggest updates.
-
-### Seon Iyu
-
-**LN-07  ·  Companion android** — A prototype undergoing evaluation. Emotional expression is a product feature. Genuine emotion is considered a defect.
-
-**Available on Cave Duck** — Open the character page ↗
+A prototype companion android undergoing evaluation. Emotional expression is a product feature. Genuine emotion is considered a defect.
 
 ### Beyond chat
 
-**Long-term direction** — I want to bring these characters into short narrative videos, visual stories, voice-based promotions, and eventually their own sites or apps.
-
-**For other builders** — I’m open to sharing selected methods, prompt structures, and testing approaches.
-
-[Meet Seon Iyu on Cave Duck](https://caveduck.io/ko/share/characters/bcea8609-afdd-427e-92b7-afb463646497?rc=S62rAkErzs&_share_hash=)
+I want to expand these characters into short narrative videos, visual stories, voice-based promotional content, and eventually their own sites or apps. I’m open to sharing selected methods, prompt structures, and testing approaches with other builders.
 
 </details>
+
+[x]: https://x.com/uuuyeonn
+[caveduck]: https://caveduck.io/ko/share/characters/bcea8609-afdd-427e-92b7-afb463646497?rc=S62rAkErzs&_share_hash=
