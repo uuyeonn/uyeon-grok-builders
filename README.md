@@ -10,8 +10,6 @@
 
 [![Seon Iyu · LN-07 · Companion android under evaluation](img/work.svg)][caveduck]
 
-[**Meet Seon Iyu on Cave Duck ↗**][caveduck]
-
 ![Beyond chat · UYEON’s long-term direction](img/direction.svg)
 
 <details>
